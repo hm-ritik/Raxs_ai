@@ -2,9 +2,9 @@ import streamlit as st
 import requests
 import json
 import time
-BACKEND_URL = "http://127.0.0.1:8000"
-backend = BACKEND_URL
+import os
 
+BACKEND_URL = os.getenv("BACKEND_URL", "http://127.0.0.1:8000")
 
 st.set_page_config(
     page_title="Raxs AI Content Moderation",
