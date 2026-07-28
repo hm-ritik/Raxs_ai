@@ -9,7 +9,7 @@ This project was developed as our **5th Semester Major Project** to understand t
 
 🎥 **Working Video**
 
-> Drive Link: **(Add your Google Drive video link here)**
+> Drive Link: **()**
 
 ---
 
